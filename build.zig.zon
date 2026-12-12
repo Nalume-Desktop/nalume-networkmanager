@@ -1,0 +1,8 @@
+.{
+    .name = .nalume_networkmanager,
+    .version = "0.1.0",
+    .fingerprint = 0x55bb2a040c879eef,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{ .libdbus = .{ .path = "../libdbus" } },
+    .paths = .{ "build.zig", "build.zig.zon", "README.md", "src" },
+}
